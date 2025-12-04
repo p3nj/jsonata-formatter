@@ -750,7 +750,7 @@ document.addEventListener('DOMContentLoaded', function() {
         // ============================================================================
         // TOKENIZATION - Extract all meaningful tokens from the expression
         // ============================================================================
-        const tokenRegex = /(\/\*[\s\S]*?\*\/)|(\/\/.*$)|(\/(?:\\.|[^\\\/])+\/[gimyus]*)|("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')|(\$\$?\w+)|\b(true|false|null|and|or|in|function|lambda|if|then|else)\b|(~>|:=|!=|<=|>=|&&|\|\||\.\.)|([{}[\]();,?.:@#]|[!=+\-*/<>%&|])|(\d+(?:\.\d+)?(?:[eE][+-]?\d+)?)|(\w+)/gm;
+        const tokenRegex = /(\/\*[\s\S]*?\*\/)|(\/\/.*$)|(\/(?:\\.|[^\\\/])+\/[gimyus]*)|("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')|(\$\$|\$(?:[a-zA-Z_]\w*)?)|\b(true|false|null|and|or|in|function|lambda|if|then|else)\b|(~>|:=|!=|<=|>=|&&|\|\||\.\.)|([{}[\]();,?.:@#]|[!=+\-*/<>%&|])|(\d+(?:\.\d+)?(?:[eE][+-]?\d+)?)|(\w+)/gm;
 
         const tokens = [];
         let match;
